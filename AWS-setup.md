@@ -41,11 +41,10 @@ sudo yum remove java-1.7.0-openjdk
 
 # set java 8 as default
 sudo alternatives --config java
+```
 
 Switch to Java 8 in Maven
 ---
 ```
 echo "JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.121-0.b13.29.amzn1.x86_64/" > ~/.mavenrc
-```
-
 ```
