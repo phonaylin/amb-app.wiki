@@ -48,3 +48,23 @@ Switch to Java 8 in Maven
 ```
 echo "JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.121-0.b13.29.amzn1.x86_64/" > ~/.mavenrc
 ```
+
+Make the app run as a service
+---
+```
+cd <app>/target
+sudo chown ec2-user:ec2-user double-resource-0.0.1-SNAPSHOT.jar
+sudo chmod 500 target/double-resource-0.0.1-SNAPSHOT.jar
+
+# create a softlink using FULL path of jar file
+sudo ln -s /home/ec2-user/amb-app/resource/target/double-resource-0.0.1-SNAPSHOT.jar /etc/init.d/double-resource-0.0.1-SNAPSHOT
+
+# start service
+sudo service double-resource-0.0.1-SNAPSHOT start
+sudo service double-resource-0.0.1-SNAPSHOT status
+
+# troubleshoot if it doesn't work
+tail -f /var/log/double-resource-0.0.1-SNAPSHOT.log
+
+
+```
