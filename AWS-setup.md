@@ -8,7 +8,7 @@ chmod 400 amb-bus-backend.pem
 
 Connect to your instance using its Public DNS:
 ```
-ssh -i "amb-bus-backend.pem" ec2-user@ec2-54-169-119-12.ap-southeast-1.compute.amazonaws.com
+ssh -i amb-bus-backend.pem ec2-user@52.77.49.9
 ```
 
 
