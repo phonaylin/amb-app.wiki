@@ -180,6 +180,11 @@ Response: List of bus routes
 }
 ```
 
+- Get bus route detail by Id `http://<hostname>:9000/busroutes/<id>?projection=summary`
+```
+http://52.77.49.9:9000/busroutes/1?projection=summary
+```
+
 ## Submit order
 
 ### Payment Flow
